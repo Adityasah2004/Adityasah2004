@@ -9,20 +9,18 @@ I run [Resonera.ai](https://resonera.ai). Our voice agents phone people and pick
 
 ### [NotchNux](https://github.com/Adityasah2004/NotchNux)
 
-<img align="right" width="38%" src="https://raw.githubusercontent.com/Adityasah2004/NotchNux/main/assets/home.png" alt="NotchNux open on its Home tab, with tasks, a focus timer and music controls">
+The black pill at the top of that terminal is a real program. NotchNux puts it on a GNOME desktop, where it shows the time, the current track or your focus timer. Point at it and it opens into tasks, notes, music, calendar, weather and system controls. When your phone rings, it shows the caller.
 
-The black pill at the top of that terminal is a real program. NotchNux puts it on a GNOME desktop, where it shows the current track or your focus timer. Click it and it opens into tasks, notes, calendar, weather and system controls.
+<img width="100%" src="https://raw.githubusercontent.com/Adityasah2004/NotchNux/main/assets/screenshots/home.png" alt="NotchNux open on its Home tab, with the next event, a task list, a focus timer and music controls">
 
-It is plain JavaScript running inside GNOME Shell, with GLSL shaders for the glass and the wallpaper transitions.
+It is plain JavaScript running inside GNOME Shell. GLSL shaders cut the glass to shape and draw the wallpaper transitions.
 
 ```sh
 git clone https://github.com/Adityasah2004/NotchNux
 cd NotchNux && ./install.sh
 ```
 
-Needs GNOME 50 on Wayland. Log out and back in after installing.
-
-<br clear="right">
+Needs GNOME 50 or 51 on Wayland. Log out and back in after installing.
 
 ### Also on this machine
 
