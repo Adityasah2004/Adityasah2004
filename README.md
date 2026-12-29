@@ -1,32 +1,33 @@
-# Hi, I'm Aditya
-
-I build voice AI at [Resonera.ai](https://resonera.ai), where I'm co-founder and CEO. Our agents make and answer phone calls for businesses in India, in Hindi, Tamil, Marathi and more.
-
-Outside work I make open-source tools for the Linux desktop and apps I want to use myself.
-
-[Website](https://resonera.ai) · [LinkedIn](https://www.linkedin.com/in/adityasah04) · [Docs for the Resonera API](https://docs.resonera.ai/guides/introduction)
-
-## NotchNux
-
-[![Stars](https://img.shields.io/github/stars/Adityasah2004/NotchNux?style=flat&label=stars&color=7aa2ff)](https://github.com/Adityasah2004/NotchNux)
-[![License: MIT](https://img.shields.io/badge/license-MIT-7aa2ff)](https://github.com/Adityasah2004/NotchNux/blob/main/LICENSE)
-
-<a href="https://github.com/Adityasah2004/NotchNux">
-  <img src="https://raw.githubusercontent.com/Adityasah2004/NotchNux/main/assets/home.png" alt="The NotchNux dashboard open on its Home tab, with tasks, a focus timer and music controls" width="420">
+<a href="https://resonera.ai">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+    <img src="assets/header-light.svg" width="100%" alt="Terminal window. Aditya, co-founder and CEO of Resonera.ai, builds AI agents that make and answer phone calls. Below, a year of GitHub contributions drawn as an audio waveform.">
+  </picture>
 </a>
 
-A notch for GNOME Shell. It sits at the top of your screen as a small pill, shows what's playing or how long is left on your timer, and opens into a dashboard with tasks, notes, calendar, weather and system controls.
+I run [Resonera.ai](https://resonera.ai). Our voice agents phone people and pick up when people phone back, in Hindi, Tamil, Marathi and other Indian languages. The [API docs](https://docs.resonera.ai/guides/introduction) are public. I'm on [LinkedIn](https://www.linkedin.com/in/adityasah04).
 
-**[See it and install it →](https://github.com/Adityasah2004/NotchNux)**
+### [NotchNux](https://github.com/Adityasah2004/NotchNux)
 
-## Other things I've made
+<img align="right" width="38%" src="https://raw.githubusercontent.com/Adityasah2004/NotchNux/main/assets/home.png" alt="NotchNux open on its Home tab, with tasks, a focus timer and music controls">
 
-| Project | What it does | Built with |
-|---|---|---|
-| [Locally-AI](https://github.com/Adityasah2004/Locally-AI) | A private AI assistant that runs on your own laptop: chat, web search, voice, images and agents | llama.cpp, Vulkan, Python |
-| [timely-sync](https://github.com/Adityasah2004/timely-sync) | Shared calendar, tasks and encrypted chat for up to four people, such as co-founders, flatmates or couples | React Native, Supabase |
-| [UPSC Atlas](https://github.com/Adityasah2004/upse-atlas) | Indian history and geography on a map with a timeline, for UPSC prep. [Try it](https://upse-atlas.vercel.app) | Next.js, MapLibre |
+The black pill at the top of that terminal is a real program. NotchNux puts it on a GNOME desktop, where it shows the current track or your focus timer. Click it and it opens into tasks, notes, calendar, weather and system controls.
 
-## Want to help?
+It is plain JavaScript running inside GNOME Shell, with GLSL shaders for the glass and the wallpaper transitions.
 
-NotchNux is the easiest place to start. Bug reports, fixes and ideas are welcome in its [issues](https://github.com/Adityasah2004/NotchNux/issues).
+```sh
+git clone https://github.com/Adityasah2004/NotchNux
+cd NotchNux && ./install.sh
+```
+
+Needs GNOME 50 on Wayland. Log out and back in after installing.
+
+<br clear="right">
+
+### Also on this machine
+
+- [`Locally-AI`](https://github.com/Adityasah2004/Locally-AI) runs chat, voice, image generation and agents on your own GPU, through llama.cpp and Vulkan.
+- [`timely-sync`](https://github.com/Adityasah2004/timely-sync) is a shared calendar and task list. Its chat is encrypted on the phone with AES-256.
+- [`upse-atlas`](https://github.com/Adityasah2004/upse-atlas) puts 9,000 years of Indian history on a map. The timeline squeezes the empty centuries so you don't scroll through them. [Open the map](https://upse-atlas.vercel.app).
+
+<sub>A <a href="scripts/build_header.py">Python script</a> redraws the header every day from the GitHub API. Each bar is one week, and the orange one is my busiest.</sub>
