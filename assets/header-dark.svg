@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 452" width="760" height="452" role="img" aria-labelledby="t d">
 <title id="t">Aditya, co-founder and CEO of Resonera.ai</title>
-<desc id="d">A terminal window. work: Co-founder and CEO, Resonera.ai. build: AI agents that make and answer phone calls. speak: TypeScript, Python, JavaScript, GLSL. desktop: GNOME on Fedora. notchnux: 33 stars, 9 forks. Below it, 741 contributions from the past year drawn as an audio waveform, one bar per week.</desc>
+<desc id="d">A terminal window. work: Co-founder and CEO, Resonera.ai. build: AI agents that make and answer phone calls. speak: TypeScript, Python, JavaScript, GLSL. desktop: GNOME on Fedora. notchnux: 33 stars, 9 forks. Below it, 742 contributions from the past year drawn as an audio waveform, one bar per week.</desc>
 <style>
 text{font-family:ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace;font-size:16px;fill:#d7deea}
 .k{fill:#7aa2ff} .d{fill:#7d8aa0} .s{font-size:13px}
@@ -23,7 +23,7 @@ text{font-family:ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,'De
 <rect class="e" style="animation-delay:-0.54s" x="276.0" y="11.5" width="3" height="11" rx="1.5" fill="#ff8f6b"/>
 <rect class="e" style="animation-delay:-0.81s" x="281.0" y="8.5" width="3" height="17" rx="1.5" fill="#ff8f6b"/>
 <rect class="e" style="animation-delay:-1.08s" x="286.0" y="12.5" width="3" height="9" rx="1.5" fill="#ff8f6b"/>
-<text class="s" x="304.0" y="21.5" style="fill:#e8edf6">741 contributions</text>
+<text class="s" x="304.0" y="21.5" style="fill:#e8edf6">742 contributions</text>
 <text x="32" y="80"><tspan class="k">aditya@github</tspan><tspan class="d"> ~ $ </tspan>whoami --verbose</text>
 <g><text class="k" x="32" y="114">work</text><text x="140" y="114">Co-founder and CEO, Resonera.ai</text></g>
 <g><text class="k" x="32" y="140">build</text><text x="140" y="140">AI agents that make and answer phone calls</text></g>
@@ -96,6 +96,6 @@ text{font-family:ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,'De
 <text class="d s" x="675.5" y="424">Dec</text>
 <rect class="b" style="animation-delay:0.60s" x="691.2" y="310.9" width="7.9" height="66.1" rx="3.9" fill="#7aa2ff"><title>Week of 2026-12-13: 27</title></rect>
 <rect class="b" style="animation-delay:0.61s" x="704.4" y="305.4" width="7.9" height="77.3" rx="3.9" fill="#7aa2ff"><title>Week of 2026-12-20: 35</title></rect>
-<rect class="b" style="animation-delay:0.62s" x="717.5" y="319.9" width="7.9" height="48.3" rx="3.9" fill="#7aa2ff"><title>Week of 2026-12-27: 16</title></rect>
+<rect class="b" style="animation-delay:0.62s" x="717.5" y="319.0" width="7.9" height="50.1" rx="3.9" fill="#7aa2ff"><title>Week of 2026-12-27: 17</title></rect>
 <path class="p" d="M32 280V408" stroke="#ff8f6b" stroke-width="1.5" opacity=".8"/>
 </g><rect x=".5" y=".5" width="759" height="451" rx="12" fill="none" stroke="#232b3a"/></svg>
