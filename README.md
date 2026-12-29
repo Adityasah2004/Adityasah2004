@@ -1,7 +1,7 @@
 <a href="https://resonera.ai">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-    <img src="assets/header-light.svg" width="100%" alt="Terminal window. Aditya, co-founder and CEO of Resonera.ai, builds AI agents that make and answer phone calls. Below, a year of GitHub contributions drawn as an audio waveform.">
+    <img src="assets/header-light.svg" width="100%" alt="Terminal window. Aditya, co-founder and CEO of Resonera.ai, builds AI agents that make and answer phone calls. Below, my programming languages by share of code and a year of GitHub contributions drawn as an audio waveform.">
   </picture>
 </a>
 
@@ -28,4 +28,4 @@ Needs GNOME 50 or 51 on Wayland. Log out and back in after installing.
 - [`timely-sync`](https://github.com/Adityasah2004/timely-sync) is a shared calendar and task list. Its chat is encrypted on the phone with AES-256.
 - [`upse-atlas`](https://github.com/Adityasah2004/upse-atlas) puts 9,000 years of Indian history on a map. The timeline squeezes the empty centuries so you don't scroll through them. [Open the map](https://upse-atlas.vercel.app).
 
-<sub>A <a href="scripts/build_header.py">Python script</a> redraws the header every day from the GitHub API. Each bar is one week, and the orange one is my busiest.</sub>
+<sub>A <a href="scripts/build_header.py">Python script</a> redraws the header every day from the GitHub API. Each waveform bar is one week, and the orange one is my busiest. The languages count code in my public repos, without forks, notebooks, HTML or CSS.</sub>
